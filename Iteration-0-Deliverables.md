@@ -27,12 +27,20 @@
 * And I press the "download" button
 * Then I should download the file
 
-**UI Mockups**
+**Lo-Fi UI:**
 
-![](https://cloud.githubusercontent.com/assets/6656062/6365766/761cfdce-bc71-11e4-8e44-ef10d0ba96a6.jpg)
+Home Page
 
-![](https://cloud.githubusercontent.com/assets/6656062/6365767/7b9014d0-bc71-11e4-8447-2e2f9ddbff9a.jpg)
+[[https://cloud.githubusercontent.com/assets/6656062/6365766/761cfdce-bc71-11e4-8e44-ef10d0ba96a6.jpg | height = 300px]]
 
-![](https://cloud.githubusercontent.com/assets/6656062/6365769/7e661b64-bc71-11e4-99cc-9e4cbb59e268.jpg)
+Frame of Upload Process
 
-![](https://cloud.githubusercontent.com/assets/6656062/6365770/7e780dd8-bc71-11e4-8918-118d03883e4d.jpg)
+[[https://cloud.githubusercontent.com/assets/6656062/6365767/7b9014d0-bc71-11e4-8447-2e2f9ddbff9a.jpg | height = 300px]]
+
+Instruction, File Upload, Parameter Upload, and Review & Submit Pages
+
+[[https://cloud.githubusercontent.com/assets/6656062/6365769/7e661b64-bc71-11e4-99cc-9e4cbb59e268.jpg | height = 300px]]
+
+Final Pages, Loading and Complete
+
+[[https://cloud.githubusercontent.com/assets/6656062/6365770/7e780dd8-bc71-11e4-8918-118d03883e4d.jpg | height = 300px]]
