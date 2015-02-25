@@ -26,3 +26,4 @@
 * Given that I am on the "final results" page
 * And I press the "download" button
 * Then I should download the file
+
