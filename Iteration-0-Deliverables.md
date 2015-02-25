@@ -27,3 +27,12 @@
 * And I press the "download" button
 * Then I should download the file
 
+**UI Mockups**
+
+![](https://cloud.githubusercontent.com/assets/6656062/6365766/761cfdce-bc71-11e4-8e44-ef10d0ba96a6.jpg)
+
+![](https://cloud.githubusercontent.com/assets/6656062/6365767/7b9014d0-bc71-11e4-8447-2e2f9ddbff9a.jpg)
+
+![](https://cloud.githubusercontent.com/assets/6656062/6365769/7e661b64-bc71-11e4-99cc-9e4cbb59e268.jpg)
+
+![](https://cloud.githubusercontent.com/assets/6656062/6365770/7e780dd8-bc71-11e4-8918-118d03883e4d.jpg)
